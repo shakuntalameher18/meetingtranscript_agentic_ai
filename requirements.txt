@@ -1,0 +1,11 @@
+ipykernel
+langchain_openai
+python-dotenv
+langchain_google_genai
+langchain_core
+langchain
+langgraph
+streamlit
+pydantic
+streamlit
+pydantic
